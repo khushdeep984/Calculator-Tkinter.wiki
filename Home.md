@@ -1,5 +1,7 @@
 Welcome to the Calculator-Tkinter wiki!
-# Addition Operation
+##  Addition Operation
 ![alt](https://github.com/khushdeep984/Calculator-Tkinter/blob/master/Addition.JPG)
-# Divide By Zero Exception
+##  Divide By Zero Exception
 ![alt](https://github.com/khushdeep984/Calculator-Tkinter/blob/master/Divide%20by%20zero%20Exception.JPG)
+## String Exception
+(https://github.com/khushdeep984/Calculator-Tkinter/blob/master/String%20Exception.JPG)
